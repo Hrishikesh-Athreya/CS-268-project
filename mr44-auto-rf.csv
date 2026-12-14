@@ -1,0 +1,7 @@
+﻿"Time(PST)","Access point","SSID","Client","Category","Event type","Details"
+"Nov 22 2026 09:57:39","TAR-MR44","","","AutoRF","Auto RF channel change","""Channel changed to improve network performance"""
+"Nov 20 2026 23:17:59","TAR-MR44","","","AutoRF","Auto RF channel change","""Channel changed to improve network performance"""
+"Nov 17 2026 23:05:58","TAR-MR44","","","AutoRF","Auto RF channel change","""Channel changed to avoid jammed channel"""
+"Nov 15 2026 22:30:22","TAR-MR44","","","AutoRF","Auto Tx power change","""Tx power increased"""
+"Nov 15 2026 22:16:54","TAR-MR44","","","AutoRF","Auto RF channel change","""Channel set for new AP"""
+"Nov 15 2026 21:49:25","TAR-MR44","","","AutoRF","Auto Tx power change","""Tx power increased"""
